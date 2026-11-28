@@ -1,0 +1,9 @@
+pydantic-ai
+pydantic
+fastmcp
+streamlit
+openpyxl
+chromadb
+openai
+python-dotenv
+pytest
